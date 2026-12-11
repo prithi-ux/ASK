@@ -1,4 +1,4 @@
-<img width="1476" height="615" alt="image" src="https://github.com/user-attachments/assets/3fd04134-4136-4c6d-9122-fdac6ddc0720" /># ASK
+# ASK
 # Aim
 Write a simple Python program for the modulation and demodulation of ASK and FSK.
 # Tools required
